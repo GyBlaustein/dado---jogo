@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <link rel="stylesheet" href="style.css">
+<head>
+  <meta charset="UTF-8">
+  <title>Rolar Dado</title>
+</head>
+<body>
+
+  <h1>🎲 Rolar um Dado</h1> 
+
+  <button onclick="rolarDado()">Rolar dado</button>
+
+  <h2 id="resultado">🎲</h2>
+
+  <script>
+    function rolarDado() {
+      let numero = Math.floor(Math.random() * 6) + 1;
+
+      let dados = ["⚀","⚁","⚂","⚃","⚄","⚅"];
+
+      document.getElementById("resultado").innerHTML = dados[numero - 1];
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,87 @@
+/* Importando uma fonte moderna do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  /* Fundo escuro elegante */
+  background-color: #121214; 
+  color: #e1e1e6;
+  
+  /* Centralizando tudo na tela */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  /* Cor vibrante com um leve brilho */
+  color: #8257e5; 
+  text-shadow: 0 0 15px rgba(130, 87, 229, 0.4);
+}
+
+button {
+  background: #8257e5;
+  color: #ffffff;
+  border: none;
+  padding: 16px 32px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  
+  /* Transições suaves para os efeitos */
+  transition: background 0.3s, transform 0.1s, box-shadow 0.3s;
+  box-shadow: 0 8px 20px rgba(130, 87, 229, 0.3);
+}
+
+button:hover {
+  background: #9466ff;
+  box-shadow: 0 10px 25px rgba(130, 87, 229, 0.5);
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: scale(0.95);
+  box-shadow: 0 4px 10px rgba(130, 87, 229, 0.3);
+}
+
+#resultado {
+  /* Tamanho GIGANTE para o dado */
+  font-size: 10rem;
+  margin-top: 20px;
+  color: #04d361; /* Verde neon */
+  text-shadow: 0 0 30px rgba(4, 211, 97, 0.5);
+  
+  /* Mantém o dado com uma altura fixa para a página não pular */
+  min-height: 200px; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  /* Animação que será ativada via JavaScript */
+  transition: transform 0.2s ease-in-out;
+}
+
+/* Classe de animação para o dado "rolando" */
+.girar {
+  animation: rolar 0.4s ease-in-out;
+}
+
+@keyframes rolar {
+  0% { transform: rotate(0deg) scale(1); }
+  25% { transform: rotate(-20deg) scale(1.1); }
+  50% { transform: rotate(20deg) scale(1.1); }
+  75% { transform: rotate(-10deg) scale(1.05); }
+  100% { transform: rotate(0deg) scale(1); }
+}
